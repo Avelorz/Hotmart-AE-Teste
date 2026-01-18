@@ -212,7 +212,7 @@ Ele executa os passos:
 
 ---
 
-## 🧾 Parâmetros do Job
+## 🧾 Parâmetros do Job (airflow_job_daily_gmv.py)
 
 O ETL suporta execução parametrizada via argumento:
 
